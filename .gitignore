@@ -2,3 +2,6 @@
 /moodlemlbackend.egg-info
 /build
 /test/temp-data
+.venv/*
+docker-compose.yml
+Dockerfile
